@@ -1,0 +1,17 @@
+{
+  "name": "com.t3chno8uddha.linux-repaint",
+  "displayName": "Linux Editor Repaint Fix",
+  "version": "1.0.0",
+  "unity": "2021.3",
+  "description": "Fixes the Unity editor on Linux not redrawing its panels when its window is shown again (e.g. switching back to its workspace in i3 or other tiling window managers). Every editor view is repainted when the editor regains focus. Does nothing on Windows or macOS.",
+  "keywords": ["linux", "editor", "repaint", "i3", "tiling", "window manager"],
+  "author": {
+    "name": "t3chno8uddha",
+    "url": "https://github.com/t3chno8uddha"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/t3chno8uddha/unity-linux-repaint.git"
+  }
+}
